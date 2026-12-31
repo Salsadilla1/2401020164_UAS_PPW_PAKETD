@@ -1,0 +1,14 @@
+Perintah: php artisan test --filter=AksesRuangTest
+
+Hasil pengujian terakhir:
+- 5 tests passed
+- 10 assertions
+
+Skenario yang diuji:
+1. Tamu diarahkan ke login.
+2. Pembaca dapat melihat daftar ruang.
+3. Pembaca ditolak pada form tulis.
+4. Admin dapat menyimpan ruang.
+5. Nomor ruang duplikat ditolak.
+
+Catatan: Jalankan ulang perintah sebelum demonstrasi dan tampilkan hasil aktualnya.
